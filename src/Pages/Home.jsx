@@ -74,18 +74,7 @@ function Home() {
 
   return (
     <main className="max-w-6xl mx-auto px-4 py-8">
-      <section className="mb-10 rounded-2xl border border-border bg-card px-6 py-10 text-center sm:px-10">
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-          Find something delicious
-        </p>
-        <h1 className="font-serif text-3xl font-bold text-text sm:text-5xl">
-          Recipes for every table
-        </h1>
-        <p className="mx-auto mt-4 max-w-xl text-muted">
-          Search recipes by name, ingredient, or cuisine, then explore the
-          details one dish at a time.
-        </p>
-
+      <section className="mb-10 rounded-2xl px-2 py-1 text-center sm:px-10">
         <form
           className="mx-auto mt-7 flex max-w-xl flex-col gap-3 sm:flex-row"
           onSubmit={handleSearchSubmit}
