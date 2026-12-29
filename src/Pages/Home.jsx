@@ -105,7 +105,7 @@ function Home() {
           />
           <button
             type="submit"
-            className="rounded-lg bg-accent px-6 py-3 font-semibold text-white transition hover:bg-accent-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="rounded-lg bg-accent px-6 py-3 font-semibold text-white transition hover:bg-accent-hover focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             Search recipes
           </button>
@@ -113,7 +113,7 @@ function Home() {
             <button
               type="button"
               onClick={handleClearSearch}
-              className="rounded-lg border border-border px-4 py-3 font-medium text-text transition hover:bg-background focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              className="rounded-lg border border-border px-4 py-3 font-medium text-text transition hover:bg-background focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               Clear
             </button>
